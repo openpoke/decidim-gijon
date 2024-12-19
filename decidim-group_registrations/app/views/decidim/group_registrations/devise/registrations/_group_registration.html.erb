@@ -1,0 +1,31 @@
+<div class="pb-8">
+  <h4 class="h4"><%= f.check_box :represent_a_group, autocomplete: "off" %></h4>
+
+  <div id="group_registration_fields" class="<%= "hidden " if f.object.represent_a_group.blank? %>form__wrapper">
+    <%= f.text_field :group_name, label: t(".name") %>
+    <%= f.text_field :group_email %>
+    <%= f.upload :group_avatar, button_class: "button button__lg button__transparent-secondary w-full" %>
+    <%= f.text_area :group_about, rows: 5 %>
+
+    <strong><%= t("decidim.groups.form.fill_in_for_verification") %></strong>
+
+    <%= f.text_field :group_document_number, help_text: t("decidim.groups.form.document_number_help") %>
+
+    <%= f.text_field :group_phone, help_text: t("decidim.groups.form.phone_help") %>
+  </div>
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    var representAGroupCheckbox = document.querySelector("#registration_user_represent_a_group");
+    var groupRegistrationFields = document.querySelector("#group_registration_fields");
+
+    representAGroupCheckbox.addEventListener("change", function() {
+      if (representAGroupCheckbox.checked) {
+        groupRegistrationFields.classList.remove("hidden");
+      } else {
+        groupRegistrationFields.classList.add("hidden");
+      }
+    });
+  });
+</script>

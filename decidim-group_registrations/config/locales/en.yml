@@ -1,0 +1,17 @@
+en:
+  activemodel:
+    attributes:
+      user:
+        represent_a_group: I represent a group/collective
+        group_name: Group/collective name
+        group_email: Group/collective email
+        group_about: Group/collective description
+        group_avatar: Group/collective avatar
+        group_document: Group/collective document
+        group_phone: Group/collective phone
+  decidim:
+    group_registrations:
+      devise:
+        registrations:
+          group_registration:
+            name: Group/collective name
