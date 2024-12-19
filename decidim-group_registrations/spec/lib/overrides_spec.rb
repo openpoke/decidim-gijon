@@ -9,7 +9,9 @@ checksums = [
   {
     package: "decidim-core",
     files: {
-      "/app/views/decidim/devise/registrations/new.html.erb" => "6f8ab8020d181e9ed5cd9cf9de0c97ae"
+      "/app/views/decidim/devise/registrations/new.html.erb" => "6f8ab8020d181e9ed5cd9cf9de0c97ae",
+      "/app/commands/decidim/create_registration.rb" => "c2fafd313dbe16624e3ef07584e946cd",
+      "/app/forms/decidim/registration_form.rb" => "19ac5dcbd1713069f3cc66dc32124711"
     }
   }
 ]

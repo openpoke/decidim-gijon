@@ -25,7 +25,6 @@ module Decidim
             nickname: form.group_nickname,
             organization: form.current_organization,
             about: form.group_about,
-            avatar: form.group_avatar,
             extended_data: {
               phone: form.group_phone,
               document_number: form.group_document_number

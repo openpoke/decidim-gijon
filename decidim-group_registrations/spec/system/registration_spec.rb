@@ -36,7 +36,6 @@ describe "Registration" do
     fill_in :registration_user_group_about, with: "About my group"
     fill_in :registration_user_group_document_number, with: "123456789"
     fill_in :registration_user_group_phone, with: "123456789"
-    dynamically_attach_file(:user_group_avatar, Decidim::Dev.asset("avatar.jpg"))
 
     click_on "Sign up"
 
@@ -44,7 +43,6 @@ describe "Registration" do
     expect(last_user.name).to eq("John Doe")
     expect(last_group.name).to eq("My Group")
     expect(last_group.managers.first).to eq(last_user)
-    byebug
   end
 
   context "when incorrect group data is provided" do

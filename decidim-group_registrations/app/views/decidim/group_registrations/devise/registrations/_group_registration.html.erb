@@ -4,7 +4,6 @@
   <div id="group_registration_fields" class="<%= "hidden " if f.object.represent_a_group.blank? %>form__wrapper">
     <%= f.text_field :group_name, label: t(".name") %>
     <%= f.text_field :group_email %>
-    <%= f.upload :group_avatar, button_class: "button button__lg button__transparent-secondary w-full" %>
     <%= f.text_area :group_about, rows: 5 %>
 
     <strong><%= t("decidim.groups.form.fill_in_for_verification") %></strong>
