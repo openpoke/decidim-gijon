@@ -16,6 +16,7 @@ module Decidim
 
           create_user_group
           create_membership
+          notify_admins
         end
 
         def create_user_group
@@ -38,6 +39,17 @@ module Decidim
             role: "creator",
             user_group: @user_group
           )
+        end
+
+        def notify_admins
+          data = {
+            event: "decidim.events.groups.user_group_created",
+            event_class: Decidim::UserGroupCreatedEvent,
+            resource: @user_group,
+            affected_users: Decidim::User.org_admins_except_me(@user)
+          }
+
+          Decidim::EventsManager.publish(**data)
         end
       end
     end

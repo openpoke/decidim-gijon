@@ -15,3 +15,33 @@ You will need to do some steps before having the app working properly once you h
 1. Fill the rest of the form and submit it.
 
 You are good to go!
+
+## Overrides applied
+
+- [x] The module [Group Registrations](decidim-group_registrations/). Allows to register a group directly on the sign up page.
+- [ ] Extra fields for the user registration/account (Name, Surname, Gender, Birthdate, DNI). Data save into `extended_data`.
+
+## Running tests
+
+For the main application:
+
+```
+bundle exec rspec spec
+```
+
+For the group_registration sub-module:
+
+```
+bundle exec rspec decidim-group_registrations
+```
+
+## Build the docker container:
+
+```
+docker build .
+```
+
+
+## Credits
+
+Developed & fixed by [Pokecode](https://pokecode.net). Specialists in [Decidim](https://github.com/decidim/decidim).

@@ -32,7 +32,7 @@ jobs:
           fetch-depth: 1
 
       - name: Install GraphicsMagick
-        run: sudo apt-get update && sudo apt-get install -y graphicsmagick
+        run: sudo apt-get update && sudo apt-get install -y graphicsmagick wkhtmltopdf
  
       - uses: ruby/setup-ruby@v1
         with:
@@ -61,6 +61,13 @@ jobs:
 
       - name: Run RSpec
         run: SIMPLECOV=1 CODECOV=1 bundle exec rspec
+        env:
+          RAILS_ENV: test
+          DATABASE_USERNAME: postgres
+          DATABASE_PASSWORD: postgres
+
+      - name: Run RSpec on Group Registrations
+        run: SIMPLECOV=1 CODECOV=1 bundle exec rspec decidim-group_registrations
         env:
           RAILS_ENV: test
           DATABASE_USERNAME: postgres
