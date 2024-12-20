@@ -19,7 +19,8 @@ You are good to go!
 ## Overrides applied
 
 - [x] The module [Group Registrations](decidim-group_registrations/). Allows to register a group directly on the sign up page.
-- [ ] Extra fields for the user registration/account (Name, Surname, Gender, Birthdate, DNI). Data save into `extended_data`.
+- [x] Extra fields for the user registration/account (Name, Surname, Gender, Birthdate, DNI). Data save into `extended_data`.
+- [x] Allows the user to hide their public profile
 
 ## Running tests
 
