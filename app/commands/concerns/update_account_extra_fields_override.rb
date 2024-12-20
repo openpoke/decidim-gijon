@@ -15,6 +15,7 @@ module UpdateAccountExtraFieldsOverride
       @user.extended_data["dni"] = @form.dni
       @user.extended_data["gender"] = @form.gender
       @user.extended_data["birthdate"] = @form.birthdate
+      @user.extended_data["hidden_profile"] = !@form.public_profile
     end
   end
 end

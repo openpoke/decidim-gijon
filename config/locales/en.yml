@@ -4,6 +4,12 @@ en:
     account:
       extra_fields:
         personal_data: Personal data
+        personal_data_help: This information is private and will never be shared with
+          anyone nor will be published.
+      public_profile_fields:
+        public_profile: Make my public profile visible
+        public_profile_help_html: You public profile shows some information about
+          you and your activity in the platform. You can visit it <a href="%{profile_url}">here</a>.
     devise:
       registrations:
         extra_fields:
@@ -17,3 +23,5 @@ en:
           single_surnames: Surnames
           single_surnames_help: Your surnames without your name
           woman: Woman
+    profile:
+      hidden_profile: This profile is not public.

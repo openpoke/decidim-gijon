@@ -1,5 +1,8 @@
 <div class="form__wrapper bg-background p-4 rounded">
-  <h2 class="h3"><%= t(".personal_data") %></h2>
+  <div>
+    <h2 class="h3"><%= t(".personal_data") %></h2>
+    <p class="text-sm text-gray-600"><%= t(".personal_data_help") %></p>
+  </div>
 
   <%= render partial: "gijon/devise/registrations/extra_fields", locals: { f: f } %>
 </div>

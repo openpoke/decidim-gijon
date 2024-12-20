@@ -9,6 +9,7 @@ module AccountFormExtraFieldsOverride
     attribute :gender, String
     attribute :birthdate, Date
     attribute :dni, String
+    attribute :public_profile, Decidim::AttributeObject::TypeMap::Boolean, default: true
   end
 
   def map_model(user)
@@ -18,5 +19,6 @@ module AccountFormExtraFieldsOverride
     self.dni = user.extended_data["dni"]
     self.gender = user.extended_data["gender"]
     self.birthdate = user.extended_data["birthdate"]
+    self.public_profile = user.extended_data["hidden_profile"].blank?
   end
 end

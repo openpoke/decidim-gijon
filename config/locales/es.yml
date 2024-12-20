@@ -4,6 +4,10 @@ es:
     account:
       extra_fields:
         personal_data: Datos personales
+        personal_data_help: Esta información es privada y nunca será compartida con nadie ni se publicará.
+      public_profile_fields:
+        public_profile: Haz visible mi perfil público
+        public_profile_help_html: Tu perfil público muestra información sobre ti y tu actividad en la plataforma. Puedes visitarlo <a href="%{profile_url}">aquí</a>.
     devise:
       registrations:
         extra_fields:
@@ -17,3 +21,5 @@ es:
           single_surnames: Apellidos
           single_surnames_help: Tus apellidos sin tu nombre
           woman: Mujer
+    profile:
+      hidden_profile: Este perfil no es público.

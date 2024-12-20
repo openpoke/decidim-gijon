@@ -5,4 +5,5 @@ Rails.application.config.to_prepare do
   Decidim::CreateRegistration.include(CreateRegistrationExtraFieldsOverride)
   Decidim::AccountForm.include(AccountFormExtraFieldsOverride)
   Decidim::UpdateAccount.include(UpdateAccountExtraFieldsOverride)
+  Decidim::ProfileCell.include(ProfileCellOverride)
 end

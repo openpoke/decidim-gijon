@@ -25,6 +25,12 @@ describe "Registration" do
     expect(user.extended_data["dni"]).to be_blank
     expect(user.extended_data["gender"]).to be_blank
     expect(user.extended_data["birthdate"]).to be_blank
+    expect(user.extended_data["hidden_profile"]).to be_blank
+
+    visit decidim.profile_path(user.nickname)
+
+    expect(page).to have_content("John Doe Mathews")
+    expect(page).to have_no_content("This profile is not public.")
   end
 
   it "Updates the user's account with extra data" do
@@ -44,5 +50,19 @@ describe "Registration" do
     expect(user.extended_data["name"]).to eq("John")
     expect(user.extended_data["surnames"]).to eq("Doe")
     expect(user.extended_data["gender"]).to eq("O")
+  end
+
+  it "Allows to hide the profile" do
+    uncheck :user_public_profile
+
+    click_on "Update account"
+
+    expect(page).to have_content("Your account was successfully updated.")
+    expect(user.reload.extended_data["hidden_profile"]).to be_present
+
+    visit decidim.profile_path(user.nickname)
+
+    expect(page).to have_no_content("John Doe")
+    expect(page).to have_content("This profile is not public.")
   end
 end

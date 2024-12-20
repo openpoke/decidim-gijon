@@ -1,0 +1,3 @@
+<!-- insert_after "erb[loud]:contains('f.text_area :about')" -->
+
+<%= render "gijon/account/public_profile_fields", f: f %>

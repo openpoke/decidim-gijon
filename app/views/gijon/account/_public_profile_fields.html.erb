@@ -1,0 +1,3 @@
+<div>
+    <%= f.check_box :public_profile, label: t(".public_profile"), help_text: t(".public_profile_help_html", profile_url: decidim.profile_path(current_user.nickname)) %>
+</div>

@@ -1,0 +1,24 @@
+<div class="profile__scaffold__top">
+  <div class="layout-1col cols-10">
+    <div class="profile__scaffold__top-content">
+      <div>
+        <div class="profile__avatar-container">
+          <div class="profile__avatar">
+            <img alt="Avatar" class="author__avatar" src="<%= asset_pack_path("media/images/default-avatar.svg") %>">
+          </div>
+        </div>
+      </div>
+      <div></div>
+      <div>
+        <%= cell "decidim/profile_actions", profile_holder, context %>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="profile__scaffold__bottom">
+  <div class="layout-1col cols-10">
+    <div class="profile__scaffold__bottom-content">
+      <%= t("gijon.profile.hidden_profile") %>
+    </div>
+  </div>
+</div>
