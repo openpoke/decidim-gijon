@@ -31,8 +31,8 @@ jobs:
         with:
           fetch-depth: 1
 
-      - name: Install GraphicsMagick
-        run: sudo apt-get update && sudo apt-get install -y graphicsmagick wkhtmltopdf
+      - run: |
+          sudo apt install wkhtmltopdf
  
       - uses: ruby/setup-ruby@v1
         with:

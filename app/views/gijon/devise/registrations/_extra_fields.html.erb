@@ -1,0 +1,32 @@
+<%= f.text_field :single_name, label: t(".single_name"), help_text: t(".single_name_help"), placeholder: "John" %>
+<%= f.text_field :single_surnames, label: t(".single_surnames"), help_text: t(".single_surnames_help"), placeholder: "Doe" %>
+<%= f.select :gender, options_for_select([[t(".man"), "M"], [t(".woman"), "F"], [t(".other"), "O"]]), :include_blank => "", label: t(".gender") %>
+<%= f.date_field :birthdate %>
+<%= f.text_field :dni, label: t(".dni"), pattern: "[A-Z0-9]{9}", maxlength: 9, help_text: t(".dni_help") %>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  var dni = document.getElementById("registration_user_dni");
+  var username = document.getElementById("registration_user_name");
+  var single_name = document.getElementById("registration_user_single_name");
+  var single_surnames = document.getElementById("registration_user_single_surnames");
+
+  dni.addEventListener("input", function(evt) {
+    if(evt.data && evt.data.match(/[^a-zA-Z0-9]/i)) {
+      dni.value = dni.value.slice(0, -1);
+    }
+    dni.value = dni.value.toUpperCase();
+  });
+
+  username.addEventListener("change", function(evt) {
+    if(username.value) {
+      if(!single_name.value) {
+        single_name.value = username.value.split(" ")[0];
+      }
+      if(!single_surnames.value) {
+        single_surnames.value = username.value.split(" ").slice(1).join(" ");
+      }
+    }
+  });
+});
+</script>

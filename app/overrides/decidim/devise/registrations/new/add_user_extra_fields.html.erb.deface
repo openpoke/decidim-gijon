@@ -1,0 +1,3 @@
+<!-- insert_after "erb[loud]:contains('decidim/account/password_fields')" -->
+
+<%= render "gijon/devise/registrations/extra_fields", f: f %>
