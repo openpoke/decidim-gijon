@@ -1,15 +1,15 @@
-<%= f.text_field :single_name, label: t(".single_name"), help_text: t(".single_name_help"), placeholder: "John" %>
-<%= f.text_field :single_surnames, label: t(".single_surnames"), help_text: t(".single_surnames_help"), placeholder: "Doe" %>
-<%= f.select :gender, options_for_select([[t(".man"), "M"], [t(".woman"), "F"], [t(".other"), "O"]]), :include_blank => "", label: t(".gender") %>
+<%= f.text_field :single_name, placeholder: "John,", label: t("gijon.devise.registrations.extra_fields.single_name"), help_text: t("gijon.devise.registrations.extra_fields.single_name_help") %>
+<%= f.text_field :single_surnames, placeholder: "Doe", label: t("gijon.devise.registrations.extra_fields.single_surnames"), help_text: t("gijon.devise.registrations.extra_fields.single_surnames_help") %>
+<%= f.select :gender, options_for_select(gender_select_options, selected: f.object.gender), :include_blank => "", label: t("gijon.devise.registrations.extra_fields.gender") %>
 <%= f.date_field :birthdate %>
-<%= f.text_field :dni, label: t(".dni"), pattern: "[A-Z0-9]{9}", maxlength: 9, help_text: t(".dni_help") %>
+<%= f.text_field :dni, label: t("gijon.devise.registrations.extra_fields.dni"), pattern: "[A-Z0-9]{9}", maxlength: 9, help_text: t("gijon.devise.registrations.extra_fields.dni_help") %>
 
 <script>
 document.addEventListener("DOMContentLoaded", function() {
-  var dni = document.getElementById("registration_user_dni");
-  var username = document.getElementById("registration_user_name");
-  var single_name = document.getElementById("registration_user_single_name");
-  var single_surnames = document.getElementById("registration_user_single_surnames");
+  var dni = document.getElementById("registration_user_dni") || document.getElementById("user_dni");
+  var username = document.getElementById("registration_user_name") || document.getElementById("user_name");
+  var single_name = document.getElementById("registration_user_single_name") || document.getElementById("user_single_name");
+  var single_surnames = document.getElementById("registration_user_single_surnames") || document.getElementById("user_single_surnames");
 
   dni.addEventListener("input", function(evt) {
     if(evt.data && evt.data.match(/[^a-zA-Z0-9]/i)) {

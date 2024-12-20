@@ -1,0 +1,3 @@
+<!-- insert_after "erb[loud]:contains('f.email_field :email')" -->
+
+<%= render "gijon/account/extra_fields", f: f %>

@@ -1,0 +1,19 @@
+---
+es:
+  gijon:
+    account:
+      extra_fields:
+        personal_data: Datos personales
+    devise:
+      registrations:
+        extra_fields:
+          dni: DNI
+          dni_help: No uses espacios ni guiones
+          gender: Me identifico como
+          man: Hombre
+          other: Ninguna de las anteriores
+          single_name: Nombre
+          single_name_help: Tu nombre sin apellidos
+          single_surnames: Apellidos
+          single_surnames_help: Tus apellidos sin tu nombre
+          woman: Mujer

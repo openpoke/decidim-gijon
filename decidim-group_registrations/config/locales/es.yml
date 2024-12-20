@@ -1,0 +1,17 @@
+es:
+  activemodel:
+    attributes:
+      user:
+        represent_a_group: Represento a un grupo/colectivo
+        group_name: Nombre del grupo/colectivo
+        group_email: Correo electrónico del grupo/colectivo
+        group_about: Descripción del grupo/colectivo
+        group_avatar: Avatar del grupo/colectivo
+        group_document: Documento del grupo/colectivo
+        group_phone: Teléfono del grupo/colectivo
+  decidim:
+    group_registrations:
+      devise:
+        registrations:
+          group_registration:
+            name: Nombre del grupo/colectivo

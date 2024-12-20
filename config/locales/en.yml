@@ -1,6 +1,9 @@
 ---
 en:
   gijon:
+    account:
+      extra_fields:
+        personal_data: Personal data
     devise:
       registrations:
         extra_fields:
