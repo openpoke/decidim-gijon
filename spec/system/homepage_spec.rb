@@ -10,7 +10,11 @@ describe "Homepage" do
     visit decidim.root_path
   end
 
-  it "includes the platform name in the footer" do
-    expect(page).to have_content("Decidim")
+  it "has a custom footer" do
+    expect(page).to have_css("img[alt='Financiado por Red.es y los Fondos de desarrollo regional de EU']")
+    within ".all-logos-footer" do
+      expect(page).to have_css("img[alt='Decidim Logo']")
+      expect(page).to have_css("img[alt='PokeCode.net']")
+    end
   end
 end
