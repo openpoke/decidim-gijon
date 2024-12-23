@@ -1,0 +1,5 @@
+<!-- surround ".mini-footer__content > div" -->
+
+<%= render "layouts/gijon/footer/pokecode_logo" do %>
+  <%= render_original %>
+<% end %>
