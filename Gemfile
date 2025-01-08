@@ -18,6 +18,7 @@ gem "bootsnap", "~> 1.3"
 gem "decidim-group_registrations", path: "decidim-group_registrations"
 gem "deface", "~> 1.9"
 
+gem "health_check"
 gem "puma", ">= 6.3.1"
 
 group :development, :test do
