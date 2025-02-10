@@ -180,6 +180,17 @@ GIT
       decidim-admin (~> 0.28.0)
       decidim-core (~> 0.28.0)
 
+GIT
+  remote: https://github.com/openpoke/decidim-module-clave.git
+  revision: 73717ef48f647b87fab5fa0f076fe23546a4835c
+  branch: main
+  specs:
+    decidim-clave (0.0.2)
+      decidim (>= 0.28, < 0.29)
+      omniauth-rails_csrf_protection (~> 1.0)
+      omniauth-saml (~> 2.1.0)
+      rails (>= 6)
+
 PATH
   remote: decidim-group_registrations
   specs:
@@ -563,6 +574,9 @@ GEM
     omniauth-rails_csrf_protection (1.0.2)
       actionpack (>= 4.2)
       omniauth (~> 2.0)
+    omniauth-saml (2.1.2)
+      omniauth (~> 2.1)
+      ruby-saml (~> 1.17)
     omniauth-twitter (1.4.0)
       omniauth-oauth (~> 1.1)
       rack
@@ -724,6 +738,9 @@ GEM
       rubocop (~> 1.33)
       rubocop-capybara (~> 2.17)
     ruby-progressbar (1.13.0)
+    ruby-saml (1.17.0)
+      nokogiri (>= 1.13.10)
+      rexml
     ruby-vips (2.2.2)
       ffi (~> 1.12)
       logger
@@ -849,6 +866,7 @@ DEPENDENCIES
   brakeman (~> 5.4)
   byebug (~> 11.0)
   decidim!
+  decidim-clave!
   decidim-decidim_awesome
   decidim-dev!
   decidim-group_registrations!
