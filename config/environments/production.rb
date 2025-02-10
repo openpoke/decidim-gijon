@@ -106,22 +106,6 @@ Rails.application.configure do
     config.logger = ActiveSupport::TaggedLogging.new(logger)
   end
 
-  if ENV["APPSIGNAL_PUSH_API_KEY"].present?
-    appsignal_logger = ActiveSupport::TaggedLogging.new(Appsignal::Logger.new("rails"))
-    if ENV["RAILS_LOG_TO_STDOUT"].present?
-      # Use AppSignal's logger and a STDOUT logger
-      logger = ActiveSupport::Logger.new($stdout)
-      logger.formatter = config.log_formatter
-      config.logger = logger.extend(ActiveSupport::Logger.broadcast(appsignal_logger))
-    else
-      config.logger = appsignal_logger
-    end
-    Sidekiq.configure_server do |config|
-      config.logger = Appsignal::Logger.new("sidekiq")
-      config.logger.formatter = Sidekiq::Logger::Formatters::WithoutTimestamp.new
-    end
-  end
-
   # Do not dump schema after migrations.
   config.active_record.dump_schema_after_migration = false
 
