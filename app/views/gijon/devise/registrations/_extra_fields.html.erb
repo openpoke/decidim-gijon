@@ -1,7 +1,7 @@
 <%= f.text_field :single_name, placeholder: "John,", label: t("gijon.devise.registrations.extra_fields.single_name"), help_text: t("gijon.devise.registrations.extra_fields.single_name_help") %>
 <%= f.text_field :single_surnames, placeholder: "Doe", label: t("gijon.devise.registrations.extra_fields.single_surnames"), help_text: t("gijon.devise.registrations.extra_fields.single_surnames_help") %>
 <%= f.select :gender, options_for_select(gender_select_options, selected: f.object.gender), :include_blank => "", label: t("gijon.devise.registrations.extra_fields.gender") %>
-<%= f.date_field :birthdate %>
+<%= f.date_field :birthdate, label: t("gijon.devise.registrations.extra_fields.birthdate") %>
 <%= f.text_field :dni, label: t("gijon.devise.registrations.extra_fields.dni"), pattern: "[A-Z0-9]{9}", maxlength: 9, help_text: t("gijon.devise.registrations.extra_fields.dni_help") %>
 
 <script>
