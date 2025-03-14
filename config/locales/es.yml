@@ -21,5 +21,6 @@ es:
           single_surnames: Apellidos
           single_surnames_help: Tus apellidos sin tu nombre
           woman: Mujer
+          birthdate: Fecha de nacimiento
     profile:
       hidden_profile: Este perfil no es público.

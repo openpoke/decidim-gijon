@@ -23,5 +23,6 @@ en:
           single_surnames: Surnames
           single_surnames_help: Your surnames without your name
           woman: Woman
+          birthdate: Birthdate
     profile:
       hidden_profile: This profile is not public.
