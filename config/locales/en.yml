@@ -1,5 +1,36 @@
 ---
 en:
+  activemodel:
+    attributes:
+      gijon_authorization_handler:
+        date_of_birth: Date of birth
+        document_number: Document number
+    errors:
+      models:
+        gijon_authorization_handler:
+          not_in_census: Not found or DNI is not correct
+  decidim:
+    authorization_handlers:
+      gijon_authorization_handler:
+        errors:
+          not_over_16: You are not over 16 years old
+          not_over_18: You are not over 18 years old
+        explanation: To verify your identity, we need to check that you are registered
+          in the Gijón City Council census.
+        fields:
+          age: Age
+          age_options:
+            any: Any
+            over_16: Over 16 years old
+            over_18: Over 18 years old
+          date_of_birth: Date of birth
+          document_number: Document number
+        name: Gijón City Council Census
+    verifications:
+      authorizations:
+        first_login:
+          actions:
+            gijon_authorization_handler: Verify identity with Gijón City Council census
   gijon:
     account:
       extra_fields:
@@ -13,6 +44,7 @@ en:
     devise:
       registrations:
         extra_fields:
+          birthdate: Date of birth
           dni: DNI
           dni_help: Don't use spaces or hyphens
           gender: I identify as
@@ -23,6 +55,5 @@ en:
           single_surnames: Surnames
           single_surnames_help: Your surnames without your name
           woman: Woman
-          birthdate: Birthdate
     profile:
       hidden_profile: This profile is not public.

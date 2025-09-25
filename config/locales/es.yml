@@ -1,16 +1,51 @@
 ---
 es:
+  activemodel:
+    attributes:
+      gijon_authorization_handler:
+        date_of_birth: Fecha de nacimiento
+        document_number: Número de documento
+    errors:
+      models:
+        gijon_authorization_handler:
+          not_in_census: No se ha encontrado o el DNI no es correcto
+  decidim:
+    authorization_handlers:
+      gijon_authorization_handler:
+        errors:
+          not_over_16: No eres mayor de 16 años
+          not_over_18: No eres mayor de 18 años
+        explanation: Para verificar tu identidad, necesitamos comprobar que estás
+          registrado en el padrón del Ayuntamiento de Gijón.
+        fields:
+          age: Edad
+          age_options:
+            any: Cualquiera
+            over_16: Mayor de 16 años
+            over_18: Mayor de 18 años
+          date_of_birth: Fecha de nacimiento
+          document_number: Número de documento
+        name: Padrón del Ayuntamiento de Gijón
+    verifications:
+      authorizations:
+        first_login:
+          actions:
+            gijon_authorization_handler: Verificar identidad con el padrón del Ayuntamiento
+              de Gijón
   gijon:
     account:
       extra_fields:
         personal_data: Datos personales
-        personal_data_help: Esta información es privada y nunca será compartida con nadie ni se publicará.
+        personal_data_help: Esta información es privada y nunca será compartida con
+          nadie ni se publicará.
       public_profile_fields:
         public_profile: Haz visible mi perfil público
-        public_profile_help_html: Tu perfil público muestra información sobre ti y tu actividad en la plataforma. Puedes visitarlo <a href="%{profile_url}">aquí</a>.
+        public_profile_help_html: Tu perfil público muestra información sobre ti y
+          tu actividad en la plataforma. Puedes visitarlo <a href="%{profile_url}">aquí</a>.
     devise:
       registrations:
         extra_fields:
+          birthdate: Fecha de nacimiento
           dni: DNI
           dni_help: No uses espacios ni guiones
           gender: Me identifico como
@@ -21,6 +56,5 @@ es:
           single_surnames: Apellidos
           single_surnames_help: Tus apellidos sin tu nombre
           woman: Mujer
-          birthdate: Fecha de nacimiento
     profile:
       hidden_profile: Este perfil no es público.
