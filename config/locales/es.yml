@@ -4,7 +4,7 @@ es:
     attributes:
       gijon_authorization_handler:
         date_of_birth: Fecha de nacimiento
-        document_number: Número de documento
+        document_number: DNI (sin la letra)
     errors:
       models:
         gijon_authorization_handler:
@@ -24,7 +24,7 @@ es:
             over_16: Mayor de 16 años
             over_18: Mayor de 18 años
           date_of_birth: Fecha de nacimiento
-          document_number: Número de documento
+          document_number: DNI (sin la letra)
         name: Padrón del Ayuntamiento de Gijón
     verifications:
       authorizations:
