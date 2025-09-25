@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 namespace :soap do
   desc "Test the GijonSoap service"
   task login: :environment do
