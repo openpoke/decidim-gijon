@@ -27,7 +27,7 @@
     "core-js": "~3.33.1",
     "css-loader": "^6.8.1",
     "expose-loader": "^4.1.0",
-    "glob": "^10.3.3",
+    "glob": "^14.0.2",
     "js-yaml": "^4.1.0",
     "mini-css-extract-plugin": "^2.7.6",
     "path-complete-extname": "^1.0.0",
